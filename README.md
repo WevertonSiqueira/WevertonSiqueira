@@ -62,9 +62,17 @@ Codex CLI · RFID · Jira · Power BI
 
 Selected academic and practical project experience; source repositories are not necessarily public.
 
-## Contribution activity
+## Contribution Observatory
 
-[View my GitHub contributions](https://github.com/WevertonSiqueira)
+<div align="center">
+
+![Animated contribution constellation — 57 contributions, snapshot December 3, 2026](assets/contribution-observatory.svg)
+
+</div>
+
+Each star represents one contribution in the recorded annual total. This artistic visualization is a snapshot, not a daily activity chart.
+
+[View my live GitHub contributions](https://github.com/WevertonSiqueira)
 
 <div align="center">
 
