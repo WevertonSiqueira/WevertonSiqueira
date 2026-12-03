@@ -1,13 +1,11 @@
 <div align="center">
 
-![Weverton Donato — profile header](assets/profile-header-v2.svg)
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Verdana&size=19&pause=1200&color=7DD3FC&center=true&vCenter=true&width=700&lines=Backend+development;Computer+science;Python+%7C+FastAPI+%7C+C%23+%7C+SQL;Always+learning%2C+always+building.)](https://git.io/typing-svg)
+![Weverton Donato — cinematic banner with Darth Vader](assets/profile-cinematic.svg)
 
 </div>
 ## About me
 
-Software developer focused on back-end development, automation and computer science. Technical education in Systems Development at SENAI.
+I studied Systems Development at SENAI. I mainly work with Python, C# and databases, and I'm interested in how software works beyond the code.
 
 ## Education & current studies
 
@@ -47,7 +45,7 @@ Drei · Spark · Panda3D · Radix UI · Howler.js · Lucide React · gifuct-js
 
 Codex CLI · RFID · Jira · Power BI
 
-## Selected project experience
+## Projects
 
 | Project area | Technologies |
 | :--- | :--- |
@@ -56,7 +54,7 @@ Codex CLI · RFID · Jira · Power BI
 | Fleet emissions dashboard | JavaScript · Chart.js · Firebase |
 | Data management applications | Python · Flask · Supabase |
 
-Selected academic and practical project experience; source repositories are not necessarily public.
+Some of these projects were developed during my technical course.
 
 ## Contribution Observatory
 
@@ -70,8 +68,3 @@ Selected academic and practical project experience; source repositories are not 
 
 [View my live GitHub contributions](https://github.com/WevertonSiqueira)
 
-<div align="center">
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:38bdf8,100:7c3aed&animation=fadeIn)
-
-</div>
