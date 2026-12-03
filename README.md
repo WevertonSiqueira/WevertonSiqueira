@@ -1,14 +1,10 @@
 <div align="center">
 
-![Weverton Donato — animated developer profile](assets/profile-header.svg)
+![Weverton Donato — profile header](assets/profile-header-v2.svg)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=7DD3FC&center=true&vCenter=true&width=700&lines=Back-end+Development;Computer+Science;Software+Architecture;Build.+Learn.+Iterate.)](https://git.io/typing-svg)
-
-![Focus](https://img.shields.io/badge/FOCUS-BACK--END-38bdf8?style=for-the-badge&labelColor=161b22)
-![Education](https://img.shields.io/badge/SENAI-SYSTEMS%20DEVELOPMENT-a78bfa?style=for-the-badge&labelColor=161b22)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Verdana&size=19&pause=1200&color=7DD3FC&center=true&vCenter=true&width=700&lines=Backend+development;Computer+science;Python+%7C+FastAPI+%7C+C%23+%7C+SQL;Always+learning%2C+always+building.)](https://git.io/typing-svg)
 
 </div>
-
 ## About me
 
 Software developer focused on back-end development, automation and computer science. Technical education in Systems Development at SENAI.
