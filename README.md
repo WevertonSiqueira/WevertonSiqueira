@@ -66,7 +66,7 @@ Selected academic and practical project experience; source repositories are not 
 
 </div>
 
-Each star represents one contribution in the recorded annual total. This artistic visualization is a snapshot, not a daily activity chart.
+
 
 [View my live GitHub contributions](https://github.com/WevertonSiqueira)
 
