@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="290" viewBox="0 0 900 290" role="img" aria-label="Weverton Donato, back-end developer, with an animated Darth Vader fan-art illustration">
+<defs>
+<linearGradient id="space" x2="1" y2=".8"><stop stop-color="#111318"/><stop offset=".58" stop-color="#12151b"/><stop offset="1" stop-color="#25252b"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#b28a69" stop-opacity=".22"/><stop offset="1" stop-color="#b28a69" stop-opacity="0"/></radialGradient>
+<linearGradient id="helmet" x1="0" y1=".1" x2="1" y2=".75"><stop stop-color="#757980"/><stop offset=".23" stop-color="#33373d"/><stop offset=".46" stop-color="#111419"/><stop offset=".76" stop-color="#090b0f"/><stop offset="1" stop-color="#48454a"/></linearGradient>
+<linearGradient id="face" x2="1" y2=".4"><stop stop-color="#3e444b"/><stop offset=".43" stop-color="#111317"/><stop offset=".72" stop-color="#080a0d"/><stop offset="1" stop-color="#34373b"/></linearGradient>
+<linearGradient id="cape" x2=".9" y2=".9"><stop stop-color="#404249"/><stop offset=".35" stop-color="#111318"/><stop offset=".7" stop-color="#08090c"/><stop offset="1" stop-color="#292a30"/></linearGradient>
+<linearGradient id="armor" x2=".8" y2="1"><stop stop-color="#60656c"/><stop offset=".24" stop-color="#31353b"/><stop offset=".52" stop-color="#101216"/><stop offset="1" stop-color="#393c42"/></linearGradient>
+<linearGradient id="metal" x2="1" y2="0"><stop stop-color="#16181c"/><stop offset=".3" stop-color="#899198"/><stop offset=".48" stop-color="#32373b"/><stop offset=".7" stop-color="#15171a"/><stop offset="1" stop-color="#66676b"/></linearGradient>
+<radialGradient id="planet"><stop stop-color="#4f5058"/><stop offset=".75" stop-color="#2a2d35"/><stop offset="1" stop-color="#17191f"/></radialGradient>
+<radialGradient id="ground"><stop stop-color="#000" stop-opacity=".8"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<filter id="redglow" x="-100%" y="-20%" width="300%" height="140%"><feGaussianBlur stdDeviation="4"/></filter>
+<clipPath id="frame"><rect width="900" height="290" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="900" height="290" fill="url(#space)"/>
+<circle cx="5.0" cy="5.0" r="1.15" fill="#d7d7ce" opacity="0.15"/><circle cx="142.5" cy="88.7" r="0.55" fill="#d7d7ce" opacity="0.25"/><circle cx="280.0" cy="172.5" r="0.55" fill="#d7d7ce" opacity="0.35"/><circle cx="417.5" cy="256.2" r="0.55" fill="#d7d7ce" opacity="0.45"/><circle cx="555.0" cy="69.9" r="0.55" fill="#d7d7ce" opacity="0.55"/><circle cx="692.5" cy="153.7" r="0.55" fill="#d7d7ce" opacity="0.15"/><circle cx="830.1" cy="237.4" r="0.55" fill="#d7d7ce" opacity="0.25"/><circle cx="77.6" cy="51.1" r="0.55" fill="#d7d7ce" opacity="0.35"/><circle cx="215.1" cy="134.8" r="0.55" fill="#d7d7ce" opacity="0.45"/><circle cx="352.6" cy="218.6" r="1.15" fill="#d7d7ce" opacity="0.55"/><circle cx="490.1" cy="32.3" r="0.55" fill="#d7d7ce" opacity="0.15"/><circle cx="627.6" cy="116.0" r="0.55" fill="#d7d7ce" opacity="0.25"/><circle cx="765.1" cy="199.8" r="0.55" fill="#d7d7ce" opacity="0.35"/><circle cx="12.6" cy="13.5" r="0.55" fill="#d7d7ce" opacity="0.45"/><circle cx="150.1" cy="97.2" r="0.55" fill="#d7d7ce" opacity="0.55"/><circle cx="287.6" cy="181.0" r="0.55" fill="#d7d7ce" opacity="0.15"/><circle cx="425.2" cy="264.7" r="0.55" fill="#d7d7ce" opacity="0.25"/><circle cx="562.7" cy="78.4" r="0.55" fill="#d7d7ce" opacity="0.35"/><circle cx="700.2" cy="162.1" r="1.15" fill="#d7d7ce" opacity="0.45"/><circle cx="837.7" cy="245.9" r="0.55" fill="#d7d7ce" opacity="0.55"/><circle cx="85.2" cy="59.6" r="0.55" fill="#d7d7ce" opacity="0.15"/><circle cx="222.7" cy="143.3" r="0.55" fill="#d7d7ce" opacity="0.25"/><circle cx="360.2" cy="227.1" r="0.55" fill="#d7d7ce" opacity="0.35"/><circle cx="497.7" cy="40.8" r="0.55" fill="#d7d7ce" opacity="0.45"/><circle cx="635.2" cy="124.5" r="0.55" fill="#d7d7ce" opacity="0.55"/><circle cx="772.8" cy="208.3" r="0.55" fill="#d7d7ce" opacity="0.15"/><circle cx="20.3" cy="22.0" r="0.55" fill="#d7d7ce" opacity="0.25"/><circle cx="157.8" cy="105.7" r="1.15" fill="#d7d7ce" opacity="0.35"/><circle cx="295.3" cy="189.4" r="0.55" fill="#d7d7ce" opacity="0.45"/><circle cx="432.8" cy="273.2" r="0.55" fill="#d7d7ce" opacity="0.55"/><circle cx="570.3" cy="86.9" r="0.55" fill="#d7d7ce" opacity="0.15"/><circle cx="707.8" cy="170.6" r="0.55" fill="#d7d7ce" opacity="0.25"/><circle cx="845.3" cy="254.4" r="0.55" fill="#d7d7ce" opacity="0.35"/><circle cx="92.8" cy="68.1" r="0.55" fill="#d7d7ce" opacity="0.45"/><circle cx="230.3" cy="151.8" r="0.55" fill="#d7d7ce" opacity="0.55"/><circle cx="367.8" cy="235.6" r="0.55" fill="#d7d7ce" opacity="0.15"/><circle cx="505.4" cy="49.3" r="1.15" fill="#d7d7ce" opacity="0.25"/><circle cx="642.9" cy="133.0" r="0.55" fill="#d7d7ce" opacity="0.35"/><circle cx="780.4" cy="216.7" r="0.55" fill="#d7d7ce" opacity="0.45"/><circle cx="27.9" cy="30.5" r="0.55" fill="#d7d7ce" opacity="0.55"/><circle cx="165.4" cy="114.2" r="0.55" fill="#d7d7ce" opacity="0.15"/><circle cx="302.9" cy="197.9" r="0.55" fill="#d7d7ce" opacity="0.25"/><circle cx="440.4" cy="11.7" r="0.55" fill="#d7d7ce" opacity="0.35"/><circle cx="577.9" cy="95.4" r="0.55" fill="#d7d7ce" opacity="0.45"/><circle cx="715.4" cy="179.1" r="0.55" fill="#d7d7ce" opacity="0.55"/><circle cx="852.9" cy="262.9" r="1.15" fill="#d7d7ce" opacity="0.15"/><circle cx="100.5" cy="76.6" r="0.55" fill="#d7d7ce" opacity="0.25"/><circle cx="238.0" cy="160.3" r="0.55" fill="#d7d7ce" opacity="0.35"/><circle cx="375.5" cy="244.0" r="0.55" fill="#d7d7ce" opacity="0.45"/><circle cx="513.0" cy="57.8" r="0.55" fill="#d7d7ce" opacity="0.55"/><circle cx="650.5" cy="141.5" r="0.55" fill="#d7d7ce" opacity="0.15"/><circle cx="788.0" cy="225.2" r="0.55" fill="#d7d7ce" opacity="0.25"/><circle cx="35.5" cy="39.0" r="0.55" fill="#d7d7ce" opacity="0.35"/><circle cx="173.0" cy="122.7" r="0.55" fill="#d7d7ce" opacity="0.45"/><circle cx="310.5" cy="206.4" r="1.15" fill="#d7d7ce" opacity="0.55"/><circle cx="448.0" cy="20.2" r="0.55" fill="#d7d7ce" opacity="0.15"/><circle cx="585.6" cy="103.9" r="0.55" fill="#d7d7ce" opacity="0.25"/><circle cx="723.1" cy="187.6" r="0.55" fill="#d7d7ce" opacity="0.35"/><circle cx="860.6" cy="271.3" r="0.55" fill="#d7d7ce" opacity="0.45"/><circle cx="108.1" cy="85.1" r="0.55" fill="#d7d7ce" opacity="0.55"/><circle cx="245.6" cy="168.8" r="0.55" fill="#d7d7ce" opacity="0.15"/><circle cx="383.1" cy="252.5" r="0.55" fill="#d7d7ce" opacity="0.25"/><circle cx="520.6" cy="66.3" r="0.55" fill="#d7d7ce" opacity="0.35"/><circle cx="658.1" cy="150.0" r="1.15" fill="#d7d7ce" opacity="0.45"/><circle cx="795.6" cy="233.7" r="0.55" fill="#d7d7ce" opacity="0.55"/><circle cx="43.1" cy="47.4" r="0.55" fill="#d7d7ce" opacity="0.15"/><circle cx="180.7" cy="131.2" r="0.55" fill="#d7d7ce" opacity="0.25"/><circle cx="318.2" cy="214.9" r="0.55" fill="#d7d7ce" opacity="0.35"/><circle cx="455.7" cy="28.6" r="0.55" fill="#d7d7ce" opacity="0.45"/><circle cx="593.2" cy="112.4" r="0.55" fill="#d7d7ce" opacity="0.55"/><circle cx="730.7" cy="196.1" r="0.55" fill="#d7d7ce" opacity="0.15"/><circle cx="868.2" cy="9.8" r="0.55" fill="#d7d7ce" opacity="0.25"/><circle cx="115.7" cy="93.6" r="1.15" fill="#d7d7ce" opacity="0.35"/><circle cx="253.2" cy="177.3" r="0.55" fill="#d7d7ce" opacity="0.45"/><circle cx="390.7" cy="261.0" r="0.55" fill="#d7d7ce" opacity="0.55"/>
+<circle cx="732" cy="120" r="174" fill="url(#halo)"/>
+<circle cx="790" cy="5" r="126" fill="url(#planet)" opacity=".47"/>
+<path d="M669 45Q748 161 892 96" fill="none" stroke="#88817b" stroke-opacity=".22"/>
+<path d="M680 49Q757 145 885 98" fill="none" stroke="#b1a69a" stroke-opacity=".12"/>
+<path d="M0 259Q215 243 441 267T900 250V290H0Z" fill="#0b0d10" opacity=".76"/>
+<path d="M0 254H900" stroke="#b9ada0" opacity=".07"/>
+<ellipse cx="735" cy="261" rx="116" ry="18" fill="url(#ground)"/>
+<!-- Darth Vader, sculptural fan art -->
+<g transform="translate(732 137)">
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -2.2;0 0" dur="5s" repeatCount="indefinite"/>
+<!-- cape and boots -->
+<path d="M-42 -16Q-72 11 -76 105L-58 110L-36 104L-10 113L27 108L54 113L72 103Q67 28 43 -16Z" fill="url(#cape)" stroke="#424348" stroke-width=".8"/>
+<path d="M-47 0Q-53 55 -58 103M-25 16Q-31 67 -22 108M41 4Q49 55 55 105" fill="none" stroke="#5c5b61" stroke-opacity=".25" stroke-width="1.2"/>
+<path d="M-30 51L-5 51L-8 104L-34 105Z M7 51L31 51L34 105L9 105Z" fill="#121418" stroke="#373a40"/>
+<path d="M-35 99Q-40 109 -36 116H-7L-7 101Z M8 101L8 116H39Q43 110 33 101Z" fill="url(#armor)" stroke="#101215"/>
+<path d="M-29 65L-13 64L-15 99L-30 99ZM13 64L27 65L30 99L15 99Z" fill="url(#armor)" stroke="#414348" stroke-width=".7"/>
+<!-- arms and chest -->
+<path d="M-43 -13Q-59 -8 -64 11L-61 39Q-57 50 -46 45L-36 3ZM42 -13Q59 -9 62 8L58 33Q53 44 43 39L34 3Z" fill="url(#armor)" stroke="#111317" stroke-width="1.4"/>
+<path d="M-55 6L-43 16M-59 17L-46 26M49 7L60 14M46 18L57 24" stroke="#76787c" opacity=".3" fill="none"/>
+<path d="M-61 36Q-65 44 -58 50L-48 48L-44 40Z M43 30Q41 40 48 46L59 43L60 34Z" fill="url(#face)" stroke="#090b0d"/>
+<path d="M-36 -21Q0 -31 36 -21L39 6L29 48H-29L-39 6Z" fill="url(#armor)" stroke="#15171b" stroke-width="1.5"/>
+<path d="M-36 -14L-10 -7L0 -14L10 -7L36 -14L29 6L0 10L-29 6Z" fill="#191c21" stroke="#606369" stroke-width="1"/>
+<path d="M-32 -11L-10 -4M32 -11L10 -4" stroke="#96999e" opacity=".4"/>
+<path d="M-26 10V37M-19 10V40M19 10V40M26 10V37" stroke="#74777d" opacity=".32" stroke-width="2"/>
+<rect x="-13" y="8" width="26" height="31" rx="2" fill="#111317" stroke="#62656c"/>
+<rect x="-9" y="12" width="18" height="7" rx="1" fill="#3d4348"/>
+<rect x="-9" y="23" width="6" height="4" fill="#6a9da3"/><rect x="-1" y="23" width="6" height="4" fill="#b8b0a5"/>
+<rect x="7" y="23" width="3" height="4" fill="#cf655d"><animate attributeName="opacity" values=".45;1;.45" dur="3s" repeatCount="indefinite"/></rect>
+<path d="M-8 32H8" stroke="#93918c" stroke-width="2" stroke-dasharray="3 2"/>
+<path d="M-32 43H32L30 53H-30Z" fill="#0c0e11" stroke="#45474b"/>
+<rect x="-8" y="44" width="16" height="10" rx="1.5" fill="url(#metal)"/>
+<rect x="-26" y="44" width="9" height="10" rx="1" fill="#34383c"/><rect x="17" y="44" width="9" height="10" rx="1" fill="#34383c"/>
+<!-- helmet and flared skirt -->
+<path d="M-57 -62Q-60 -87 -40 -105Q-23 -120 0 -120Q27 -120 43 -103Q60 -85 55 -59L65 -21Q37 -9 17 -18L0 -29L-17 -18Q-38 -9 -65 -21Z" fill="url(#helmet)" stroke="#111318" stroke-width="1.6"/>
+<path d="M-53 -60Q-55 -88 -35 -105Q-19 -116 -2 -116" stroke="#aeb3b8" stroke-opacity=".55" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<path d="M-44 -52L-58 -24Q-43 -16 -27 -20L-24 -42ZM44 -52L58 -24Q43 -16 27 -20L24 -42Z" fill="#121419" stroke="#4a4b51" stroke-width=".8"/>
+<path d="M-40 -64Q-35 -80 0 -80Q35 -80 40 -64L34 -39L20 -19L0 -14L-20 -19L-34 -39Z" fill="url(#face)" stroke="#090b0e" stroke-width="1.5"/>
+<path d="M-38 -67Q-19 -77 -6 -64L-12 -52Q-24 -49 -36 -57Z M38 -67Q19 -77 6 -64L12 -52Q24 -49 36 -57Z" fill="#0b0d10" stroke="#74787e" stroke-width="1.4"/>
+<path d="M-33 -65Q-22 -70 -13 -65L-18 -61Z" fill="#666b72" opacity=".63"/>
+<path d="M31 -65Q22 -70 13 -65L18 -61Z" fill="#44474c" opacity=".7"/>
+<path d="M0 -75L-10 -48L0 -40L10 -48Z" fill="url(#armor)" stroke="#505358" stroke-width=".7"/>
+<path d="M-31 -50L-24 -28L-13 -36L-14 -48Z M31 -50L24 -28L13 -36L14 -48Z" fill="#30343a" stroke="#101216"/>
+<path d="M0 -46L-18 -22L-12 -17H12L18 -22Z" fill="#080a0d" stroke="#62666b" stroke-width="1.1"/>
+<path d="M-9 -27V-20M-4 -34V-20M1 -38V-20M6 -32V-20M11 -26V-20" stroke="#7e8286" stroke-width="1.8"/>
+<circle cx="-20" cy="-20" r="3" fill="url(#metal)"/><circle cx="20" cy="-20" r="3" fill="url(#metal)"/>
+<path d="M-51 -46L-61 -24M51 -46L61 -24" fill="none" stroke="#a09da1" stroke-opacity=".24"/>
+<!-- lightsaber, positioned alongside the miniature -->
+<g transform="translate(54 38) rotate(19)">
+<rect x="-2.5" y="-18" width="5" height="22" rx="1.5" fill="url(#metal)" stroke="#101215"/>
+<path d="M-2.5 -14H2.5M-2.5 -10H2.5M-2.5 -6H2.5" stroke="#0d0f12"/>
+<g><rect x="-4" y="-127" width="8" height="110" rx="4" fill="#d94c48" filter="url(#redglow)" opacity=".7"><animate attributeName="opacity" values=".45;.82;.45" dur="2.2s" repeatCount="indefinite"/></rect><rect x="-1.8" y="-127" width="3.6" height="110" rx="1.8" fill="#ffd3c8"/></g>
+</g>
+</g>
+</g>
+<!-- restrained typography -->
+<g font-family="Georgia, Times New Roman, serif">
+<text x="42" y="106" font-size="43" fill="#eeeae4" letter-spacing="-.9">Weverton Donato</text>
+</g>
+<g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
+<text x="44" y="137" font-size="17" fill="#c5c3c2">Back-end development &amp; computer science</text>
+<path d="M44 160H91" stroke="#ad9580" stroke-width="1.4"/>
+<text x="44" y="187" font-size="13" fill="#aeb2ba">Python, C#, APIs and databases.</text>
+<text x="44" y="208" font-size="13" fill="#aeb2ba">Studying linear algebra and software architecture.</text>
+<text x="44" y="267" font-size="10" fill="#9b9998" letter-spacing=".7">BRAZIL</text>
+<text x="875" y="274" font-size="9" fill="#a6a0a0" text-anchor="end">Darth Vader · fan art</text>
+</g>
+</g>
+<rect x=".5" y=".5" width="899" height="289" rx="12" fill="none" stroke="#36363b"/>
+</svg>
