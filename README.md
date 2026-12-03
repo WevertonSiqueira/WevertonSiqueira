@@ -1,6 +1,6 @@
 <div align="center">
 
-![Weverton Donato — cinematic banner with Darth Vader](assets/profile-cinematic.svg)
+![Weverton Donato — profile header](assets/profile-minimal.svg)
 
 </div>
 ## About me
@@ -58,11 +58,16 @@ Some of these projects were developed during my technical course.
 
 ## Contribution Observatory
 
-<div align="center">
-
-![Animated contribution constellation — 57 contributions, snapshot December 3, 2026](assets/contribution-observatory.svg)
-
-</div>
+<table>
+<tr>
+<td width="22%" align="center" valign="middle">
+<a href="https://giphy.com/stickers/SportsManias-star-wars-darth-vader-irNysQgVlpHwjBDIqP"><img src="https://media.giphy.com/media/irNysQgVlpHwjBDIqP/giphy.gif" width="150" alt="Animated Darth Vader sticker by Animanias" /></a>
+</td>
+<td width="78%" align="center" valign="middle">
+<img src="assets/contribution-observatory.svg" width="680" alt="Contribution constellation — 57 contributions, December 3, 2026 snapshot" />
+</td>
+</tr>
+</table>
 
 
 
