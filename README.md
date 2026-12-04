@@ -1,6 +1,6 @@
 <div align="center">
 
-![Weverton Donato — profile header](assets/profile-minimal.svg)
+![Weverton Donato — night workspace](assets/night-workspace.svg)
 
 </div>
 ## About me
