@@ -71,7 +71,7 @@ Some of these projects were developed during my technical course.
 <a href="https://giphy.com/stickers/SportsManias-star-wars-darth-vader-irNysQgVlpHwjBDIqP"><img src="https://media.giphy.com/media/irNysQgVlpHwjBDIqP/giphy.gif" width="150" alt="Animated Darth Vader sticker by Animanias" /></a>
 </td>
 <td width="78%" align="center" valign="middle">
-<img src="assets/contribution-observatory.svg" width="680" alt="Contribution constellation — 57 contributions, December 3, 2026 snapshot" />
+<img src="assets/contribution-observatory.svg" width="680" alt="Contribution constellation — 70 contributions, December 3, 2026 snapshot" />
 </td>
 </tr>
 </table>
