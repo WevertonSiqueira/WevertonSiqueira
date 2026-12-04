@@ -59,18 +59,11 @@ Some of these projects were developed during my technical course.
 
 ## Contribution Observatory
 
-<table>
-<tr>
-<td width="22%" align="center" valign="middle">
-<a href="https://giphy.com/stickers/SportsManias-star-wars-darth-vader-irNysQgVlpHwjBDIqP"><img src="https://media.giphy.com/media/irNysQgVlpHwjBDIqP/giphy.gif" width="150" alt="Animated Darth Vader sticker by Animanias" /></a>
-<br />
-<sub><a href="https://sketchfab.com/3d-models/lego-darth-vader-d65fe1756ee84f8eb7c241dfc7f32f5f">LEGO Darth Vader · View 3D model</a></sub>
-</td>
-<td width="78%" align="center" valign="middle">
-<img src="assets/contribution-observatory.svg" width="680" alt="Contribution constellation — 70 contributions, December 3, 2026 snapshot" />
-</td>
-</tr>
-</table>
+<div align="center">
+
+<img src="assets/contribution-observatory.svg" width="100%" alt="Contribution constellation — 70 contributions, December 3, 2026 snapshot" />
+
+</div>
 
 
 
