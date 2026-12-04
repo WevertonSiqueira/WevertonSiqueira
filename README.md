@@ -1,11 +1,16 @@
 <div align="center">
 
-![Weverton Donato — night workspace](assets/night-workspace.svg)
+![Rainy evening in a developer's workspace](assets/room-at-dusk.svg)
+
+# Weverton Donato
+
+Back-end development · Computer science
 
 </div>
+
 ## About me
 
-I studied Systems Development at SENAI. I mainly work with Python, C# and databases, and I'm interested in how software works beyond the code.
+I completed the Systems Development course at SENAI. I work with Python, C# and databases, and I'm studying computer science and linear algebra.
 
 ## Education & current studies
 
