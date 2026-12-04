@@ -1,12 +1,6 @@
 <div align="center">
 
-<a href="https://giphy.com/gifs/pixel-rain-art-rcBw7KJNQEJS5MFUiv"><img src="https://media0.giphy.com/media/rcBw7KJNQEJS5MFUiv/giphy.gif" alt="Pixel Mood — animated pixel art by GORA" width="100%" /></a>
-
-<sub>Pixel art by <a href="https://giphy.com/andrgorayeb">GORA</a></sub>
-
-# Weverton Donato
-
-Back-end development · Computer science
+![Weverton Donato — Back-end development and computer science](assets/room-at-dusk-editorial.svg)
 
 </div>
 
